@@ -1,0 +1,10 @@
+particion,etiqueta,clase,ventanas,porcentaje_particion
+train,0,variabilidad_baja,49,33.333333333333336
+train,1,variabilidad_media,49,33.333333333333336
+train,2,variabilidad_alta,49,33.333333333333336
+val,0,variabilidad_baja,38,65.51724137931035
+val,1,variabilidad_media,18,31.03448275862069
+val,2,variabilidad_alta,2,3.4482758620689653
+test,0,variabilidad_baja,18,33.9622641509434
+test,1,variabilidad_media,22,41.509433962264154
+test,2,variabilidad_alta,13,24.528301886792452

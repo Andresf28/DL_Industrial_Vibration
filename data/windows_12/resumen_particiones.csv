@@ -1,0 +1,4 @@
+particion,ventanas,porcentaje,segmentos,lecturas_unicas
+train,302,57.196969696969695,4,1842
+val,118,22.348484848484848,1,714
+test,108,20.454545454545453,1,660

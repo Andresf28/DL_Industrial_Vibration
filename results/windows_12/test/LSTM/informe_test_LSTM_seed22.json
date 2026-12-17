@@ -1,0 +1,33 @@
+{
+  "variabilidad_baja": {
+    "precision": 0.967741935483871,
+    "recall": 0.7692307692307693,
+    "f1-score": 0.8571428571428571,
+    "support": 39.0
+  },
+  "variabilidad_media": {
+    "precision": 0.6136363636363636,
+    "recall": 0.8181818181818182,
+    "f1-score": 0.7012987012987013,
+    "support": 33.0
+  },
+  "variabilidad_alta": {
+    "precision": 0.8484848484848485,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.8115942028985508,
+    "support": 36.0
+  },
+  "accuracy": 0.7870370370370371,
+  "macro avg": {
+    "precision": 0.8099543825350278,
+    "recall": 0.7883967883967884,
+    "f1-score": 0.7900119204467031,
+    "support": 108.0
+  },
+  "weighted avg": {
+    "precision": 0.8197906484196806,
+    "recall": 0.7870370370370371,
+    "f1-score": 0.7943409247757074,
+    "support": 108.0
+  }
+}

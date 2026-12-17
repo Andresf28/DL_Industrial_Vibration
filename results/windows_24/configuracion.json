@@ -1,0 +1,67 @@
+{
+  "python": "3.13.15",
+  "versiones": {
+    "torch": "2.11.0+cu130",
+    "optuna": "5.0.0",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "dispositivo": "cuda",
+  "smoke_test": false,
+  "n_trials": 50,
+  "max_epochs": 100,
+  "patience": 15,
+  "search_seeds": [
+    101,
+    202
+  ],
+  "final_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "fuentes_sha256": {
+    "asignacion_segmentos.csv": "5e4417bffb03d18757754b7741cac8b7ec98b9bdbb08b5b64d8c96b7cd0487cc",
+    "balance_etiquetas.csv": "4e4eca9b6ba80775ddd9ef10878437f3fe66a93876c21320dee79eafa1640e48",
+    "estadisticas_ventanas.csv": "dbb35ff35e7119df31d67c875b3e6dce15b56f7305bc512bf41ebeea8b1720de",
+    "lecturas_sin_ventana.csv": "eb580817fc9cbf2ee5f263948a091e1e2d8bf6e92bbfd7ddfe0925c68f75ad3d",
+    "resumen_enventanado.csv": "0bb65a9baed46dadec80e6cfaacba16b719b01dcc552647ea578e47bd9adaf30",
+    "resumen_particiones.csv": "fd4bd63813828b7e6985d16de9b72891288aad85a30ec652b8f53cbc54c78242",
+    "test.csv": "6b128677337d151e7a24e1751e03ff05b2d7290dfbfc026c6bbbbd102852a162",
+    "train.csv": "d7b49e83cd2f35ad8e62503141fe6673022139c734e0f7c8dabc0167220dcb67",
+    "val.csv": "1a3e75baa1cf71b215a31f54f1a2f5c9e3b7507aa440141f48808369ea074f22",
+    "ventanas_clasificacion.csv": "3cb915b342e1dd2de4a309bbd73776033a02b33f48d187415b1f0f9924c09942",
+    "ventanas_etiquetadas.csv": "5b043ba4bc66454fbd52d9580fd1c7315b00d9d18706287340ad7fabd18e573c",
+    "verificacion_separacion.csv": "34a9e3578ae6e584e0ac69997e57679229583b12741ca013174bba7a3b02f53e",
+    "test.npz": "d8d5bb29ba2c7e146d253c22db67176265a0d33a38de255fa38ec77830ad9460",
+    "train.npz": "baf196e5df43a41c514a2f18f5cc3aedbff64356e12e4cb812f3d5252af5dd8d",
+    "val.npz": "2140fa63905e2f1aca630dc7ac03e074f1002f0b0058f3382c81fdde7c65987f",
+    "ventanas_clasificacion.npz": "4349baeff38e45241f2bc4d0241ccd1824ce705386a9c3afe712ab4ade31d152"
+  },
+  "regla_etiquetado": {
+    "indicador": "sqrt(s_X**2 + s_Y**2 + s_Z**2)",
+    "ddof": 1,
+    "lecturas_por_ventana": 24,
+    "avance": 12,
+    "solapamiento": 0.5,
+    "cuantiles": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "metodo_cuantil": "linear",
+    "umbral_baja_media": 7.267723535050474,
+    "umbral_media_alta": 10.639813638389434,
+    "regla": "0 si V <= umbral_baja_media; 1 si umbral_baja_media < V <= umbral_media_alta; 2 si V > umbral_media_alta",
+    "clases": {
+      "0": "variabilidad_baja",
+      "1": "variabilidad_media",
+      "2": "variabilidad_alta"
+    },
+    "ajuste": "Solo train de ventanas de 24 lecturas dividido por segmento_id",
+    "ventanas_train": 147
+  }
+}

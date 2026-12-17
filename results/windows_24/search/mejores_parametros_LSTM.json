@@ -1,0 +1,16 @@
+{
+  "params": {
+    "lr": 0.003623688634354584,
+    "weight_decay": 8.599197899448507e-05,
+    "batch_size": 32,
+    "dropout": 0.24494459630515755,
+    "hidden": 16,
+    "layers": 2
+  },
+  "val_f1_macro_busqueda": 0.7254963923021536,
+  "trial": 22,
+  "search_seeds": [
+    101,
+    202
+  ]
+}

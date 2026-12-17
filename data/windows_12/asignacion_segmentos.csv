@@ -1,0 +1,7 @@
+segmento_id,particion,ventanas,intervalos
+s1_t10,train,298,2
+s1_t2,train,1,1
+s1_t3,train,2,1
+s1_t5,val,118,1
+s1_t8,train,1,1
+s1_t9,test,108,2

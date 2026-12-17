@@ -1,0 +1,49 @@
+{
+  "modelo_recomendado": "Transformer",
+  "criterio": "Mayor media de F1 macro de validación",
+  "parametros_por_modelo": {
+    "TCN": {
+      "lr": 0.0049867433005791936,
+      "weight_decay": 0.0009617413472847615,
+      "batch_size": 16,
+      "dropout": 0.2172490238455892,
+      "channels": 32,
+      "blocks": 3,
+      "kernel": 3
+    },
+    "LSTM": {
+      "lr": 0.003623688634354584,
+      "weight_decay": 8.599197899448507e-05,
+      "batch_size": 32,
+      "dropout": 0.24494459630515755,
+      "hidden": 16,
+      "layers": 2
+    },
+    "RNN": {
+      "lr": 0.004891712193032491,
+      "weight_decay": 0.00010868162352235718,
+      "batch_size": 64,
+      "dropout": 0.15880829264230667,
+      "hidden": 64,
+      "layers": 2
+    },
+    "Transformer": {
+      "lr": 0.004487475874878554,
+      "weight_decay": 1.097946276946626e-05,
+      "batch_size": 32,
+      "dropout": 0.32780161896678034,
+      "d_model": 32,
+      "heads": 2,
+      "layers": 2,
+      "ff_multiplier": 2
+    }
+  },
+  "semillas": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "test_usado_para_elegir": false
+}

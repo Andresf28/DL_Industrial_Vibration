@@ -1,0 +1,22 @@
+{
+  "indicador": "sqrt(s_X**2 + s_Y**2 + s_Z**2)",
+  "ddof": 1,
+  "lecturas_por_ventana": 24,
+  "avance": 12,
+  "solapamiento": 0.5,
+  "cuantiles": [
+    0.3333333333333333,
+    0.6666666666666666
+  ],
+  "metodo_cuantil": "linear",
+  "umbral_baja_media": 7.267723535050474,
+  "umbral_media_alta": 10.639813638389434,
+  "regla": "0 si V <= umbral_baja_media; 1 si umbral_baja_media < V <= umbral_media_alta; 2 si V > umbral_media_alta",
+  "clases": {
+    "0": "variabilidad_baja",
+    "1": "variabilidad_media",
+    "2": "variabilidad_alta"
+  },
+  "ajuste": "Solo train de ventanas de 24 lecturas dividido por segmento_id",
+  "ventanas_train": 147
+}

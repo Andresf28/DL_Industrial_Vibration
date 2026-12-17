@@ -1,0 +1,4 @@
+conjunto_a,conjunto_b,segmento_id_compartidos,intervalo_seleccionado_compartidos,ventana_id_compartidos,indice_muestra_compartidos,fila_csv_origen_compartidos
+train,val,0,0,0,0,0
+train,test,0,0,0,0,0
+val,test,0,0,0,0,0

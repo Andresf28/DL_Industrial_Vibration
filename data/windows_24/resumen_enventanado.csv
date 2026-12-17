@@ -1,0 +1,10 @@
+intervalo_seleccionado,segmento_id,lecturas_origen,ventanas,lecturas_utilizadas,lecturas_sin_ventana
+1,s1_t2,12,0,0,12
+2,s1_t3,19,0,0,19
+3,s1_t4,3,0,0,3
+4,s1_t5,717,58,708,9
+5,s1_t8,15,0,0,15
+6,s1_t9,221,17,216,5
+7,s1_t9,446,36,444,2
+8,s1_t10,1283,105,1272,11
+9,s1_t10,525,42,516,9
